@@ -139,6 +139,20 @@ The script builds the Maven package, copies runtime dependencies, and uses `jpac
 dist\MusicSync\MusicSync.exe
 ```
 
+### macOS application
+
+Run:
+
+```bash
+./build.sh
+```
+
+The script builds the Maven package, copies runtime dependencies, and uses `jpackage` to create:
+
+```text
+dist/MusicSync.app
+```
+
 ### Manual build commands
 
 ```batch
